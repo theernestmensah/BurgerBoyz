@@ -75,6 +75,7 @@ button {
   background: rgba(245, 227, 205, 0.9);
   border-bottom: 1px solid rgba(20, 18, 15, 0.12);
   backdrop-filter: blur(18px);
+  will-change: transform;
 }
 
 .site-header.is-scrolled {
@@ -481,6 +482,7 @@ h1 {
   background: var(--paper);
   box-shadow: 8px 8px 0 var(--ink);
   overflow: hidden;
+  will-change: transform;
 }
 
 .menu-item.is-hidden {
@@ -495,6 +497,7 @@ h1 {
 
 .menu-item > div {
   padding: 20px;
+  background: var(--paper);
 }
 
 .menu-item h3 {
@@ -537,6 +540,10 @@ h1 {
   grid-template-rows: 1fr;
   background: var(--ink);
   color: var(--paper);
+}
+
+.menu-item.compact > div {
+  background: transparent;
 }
 
 .menu-item.compact p,
@@ -783,13 +790,19 @@ h1 {
   text-align: right;
 }
 
-.reveal {
+body:not(.motion-ready) .reveal,
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body.motion-ready .reveal {
   opacity: 0;
   transform: translateY(18px);
   transition: opacity 560ms ease, transform 560ms ease;
 }
 
-.reveal.is-visible {
+body.motion-ready .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -1003,12 +1016,59 @@ h1 {
   }
 
   .menu-item {
-    grid-template-rows: 210px 1fr;
+    grid-template-rows: minmax(190px, 42vw) auto;
     box-shadow: 5px 5px 0 var(--ink);
+  }
+
+  .menu-item > div {
+    position: relative;
+    z-index: 1;
+    margin: -18px 12px 12px;
+    padding: 18px;
+    border: 2px solid var(--ink);
+    border-radius: var(--radius);
+    background: rgba(255, 248, 237, 0.97);
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+
+  .menu-item img {
+    min-height: 210px;
+    filter: saturate(1.05) contrast(0.96);
+  }
+
+  .menu-item h3 {
+    font-size: 2rem;
+  }
+
+  .menu-item p {
+    color: #2a231e;
+    font-size: 0.98rem;
+    line-height: 1.42;
   }
 
   .menu-item.compact {
     grid-template-rows: 1fr;
+  }
+
+  .menu-item.compact > div {
+    margin: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .menu-board {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-color: var(--red) var(--paper);
+  }
+
+  .menu-board img {
+    width: 760px;
+    max-width: none;
+    min-height: 428px;
+    object-fit: contain;
   }
 
   .site-footer {
