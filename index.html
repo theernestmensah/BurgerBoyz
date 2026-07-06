@@ -10,11 +10,11 @@
     />
     <meta
       name="keywords"
-      content="Burger Boyz, Burger Boyz Ghana, Burger Boyz menu, Sweet Boy burger, Play Boy burger, Fresh Boy burger, Wahala Boy, loaded fries Ghana, Boy Sauce, burgers in Accra"
+      content="Burger Boyz, Burger Boyz Ghana, Burger Boyz menu, Sweet Boy burger, Play Boy burger, Fresh Boy burger, Fresh Boy, Wahala Boy, loaded fries Ghana, Boy Sauce, burgers in Accra"
     />
     <meta name="author" content="Burger Boyz" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#e91519" />
+    <meta name="theme-color" content="#f41418" />
     <link rel="canonical" href="https://www.burgerboyzgh.com/" />
     <link rel="icon" href="assets/images/burger-boyz-logo-mark.jpg" type="image/jpeg" />
     <link rel="apple-touch-icon" href="assets/images/burger-boyz-logo-mark.jpg" />
@@ -48,7 +48,7 @@
     />
 
     <link rel="preload" href="assets/images/floating-bun-sweet-boy-burger.jpg" as="image" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=crav-rebuild-1" />
 
     <script type="application/ld+json">
       {
@@ -140,455 +140,223 @@
   </head>
 
   <body>
+    <div class="loader" data-loader aria-label="Loading Burger Boyz kitchen">
+      <span>PREPARING BOYZ KITCHEN...</span>
+    </div>
+
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header" data-header>
       <a class="brand" href="#top" aria-label="Burger Boyz home">
-        <img src="assets/images/burger-boyz-logo-mark.jpg" alt="Burger Boyz logo" width="56" height="56" />
-        <span>Burger Boyz</span>
+        <img src="assets/images/burger-boyz-logo-mark.jpg" alt="Burger Boyz logo" width="58" height="58" />
+        <span>BURGER BOYZ</span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary navigation" data-nav>
-        <a href="#menu">Menu</a>
-        <a href="#signature">Signature</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#visit">Visit</a>
-      </nav>
-
-      <a class="header-cta" href="https://www.instagram.com/burgerboyzgh/" target="_blank" rel="noopener">
-        Order
-      </a>
-
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-actions">
+        <a class="pill pill-red" href="#burgers">BURGERS</a>
+        <button class="pill pill-menu" type="button" aria-expanded="false" aria-controls="menu-drawer" data-menu-toggle>
+          <span>MENU</span>
+          <span class="hamburger" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
     </header>
+
+    <aside class="menu-drawer" id="menu-drawer" data-menu-drawer aria-hidden="true">
+      <button class="drawer-close" type="button" data-menu-close>Close</button>
+      <nav aria-label="Menu drawer navigation">
+        <a href="#top">Home</a>
+        <a href="#about">About</a>
+        <a href="#burgers">Burgers</a>
+        <a href="#menu">Full Menu</a>
+        <a href="#visit">Contact</a>
+      </nav>
+      <p>Sweet Boy · Play Boy · Fresh Boy · Bad Boy Fries</p>
+    </aside>
 
     <main id="main">
       <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Cantonments heat. East Legon weekends. Boy Sauce forever.</p>
-          <h1 id="hero-title">Burger Boyz</h1>
-          <p class="hero-lede">
-            Big Ghana flavour stacked on butter toasted buns: grass-fed beef, crispy chicken,
-            caramelized onions, spicy fries, and the sauce that made the Boyz loud.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#menu">See the menu</a>
-            <a class="button button-ghost" href="tel:+233555800803">Call Cantonments</a>
+        <div class="hero-meta">Est. Accra — Cantonments, Ghana</div>
+        <h1 id="hero-title" class="poster-title" aria-label="The Burger">
+          <span>THE</span>
+          <span>BURGER</span>
+        </h1>
+
+        <img
+          class="hero-burger"
+          src="assets/images/hero-burger-cutout.png"
+          alt="Burger Boyz Sweet Boy burger with floating bun and sauce"
+          width="1070"
+          height="1240"
+        />
+
+        <div class="hero-bites" aria-hidden="true"><span></span><span></span></div>
+        <div class="sticker sticker-left">SWEET<br />BOY</div>
+        <div class="sticker sticker-right">BOY<br />SAUCE</div>
+        <div class="brand-word">BOYZ</div>
+
+        <p class="hero-copy hero-copy-left">
+          Butter toasted buns, grass-fed patties, egg, cheese, caramelized onion and that signature Boysauce.
+        </p>
+        <p class="hero-copy hero-copy-right">
+          Loaded fries, crispy chicken, late-night heat and Ghana flavour stacked for the hungry.
+        </p>
+      </section>
+
+      <section class="classic" id="about" aria-labelledby="classic-title">
+        <p class="label label-floating">TOP CLASSIC</p>
+        <h2 id="classic-title" class="section-title">JUICY CHEESY FULLY LOADED</h2>
+        <p>
+          Burger Boyz brings the sauce-heavy smash energy to Accra with unapologetic stacks,
+          crunchy fries, chicken heat, and the Boy Sauce finish on every bite.
+        </p>
+        <a class="order-button" href="tel:+233555800803">ORDER NOW</a>
+      </section>
+
+      <section class="photo-strip" aria-label="Burger Boyz food moments">
+        <img src="assets/images/burger-prep-line-with-boysauce.jpg" alt="Burger Boyz prep line with buns and Boysauce" width="1440" height="1080" loading="lazy" />
+        <img src="assets/images/burger-assembly-on-griddle.jpg" alt="Burger Boyz burger assembly on griddle" width="1440" height="1800" loading="lazy" />
+        <img src="assets/images/burger-fries-and-drinks-combo.jpg" alt="Burger Boyz burgers fries and drinks combo" width="1440" height="1307" loading="lazy" />
+        <img src="assets/images/burger-boyz-chef-at-stall.jpg" alt="Burger Boyz chef at stall" width="1440" height="957" loading="lazy" />
+        <img src="assets/images/loaded-burger-handheld-closeup.jpg" alt="Loaded Burger Boyz burger handheld closeup" width="1440" height="1800" loading="lazy" />
+      </section>
+
+      <section class="experience" aria-labelledby="experience-title">
+        <div class="experience-text">
+          <p class="label">EXPERIENCE</p>
+          <h2 id="experience-title">FOOD THAT FEELS GOOD</h2>
+          <div class="mini-stats">
+            <span>High Protein</span>
+            <span>Fresh Buns</span>
+            <span>Boy Sauce</span>
           </div>
         </div>
+        <figure class="experience-card tall">
+          <img src="assets/images/big-boy-tower-burger.jpg" alt="Burger Boyz tall burger stack" width="1080" height="1080" loading="lazy" />
+          <figcaption>BOLD FLAVOUR</figcaption>
+        </figure>
+        <figure class="experience-card">
+          <img src="assets/images/friends-sharing-burger-boyz.jpg" alt="Friends sharing Burger Boyz burgers" width="1440" height="957" loading="lazy" />
+          <figcaption>TRUE TASTE</figcaption>
+        </figure>
+      </section>
 
-        <div class="hero-stage reveal" aria-label="Burger Boyz Sweet Boy burger">
-          <p class="hero-word hero-word-top">SWEET</p>
-          <img
-            class="hero-burger"
-            src="assets/images/floating-bun-sweet-boy-burger.jpg"
-            alt="Burger Boyz Sweet Boy burger with floating bun and sauce"
-            width="1440"
-            height="1800"
-          />
-          <p class="hero-word hero-word-bottom">BOYZ</p>
-          <span class="sticker sticker-one">Grass-fed beef</span>
-          <span class="sticker sticker-two">Boysauce</span>
+      <section class="ingredient-stack" id="burgers" aria-labelledby="stack-title">
+        <h2 id="stack-title">EVERY LAYER PACKED WITH SIGNATURE FLAVOR</h2>
+        <div class="layers" aria-label="Burger layers">
+          <img src="assets/images/crispy-breakfast-burger-on-board.jpg" alt="Crispy Burger Boyz breakfast burger" width="1440" height="1800" loading="lazy" />
+          <img src="assets/images/classic-boyz-burger-on-board.jpg" alt="Classic Burger Boyz burger on board" width="1440" height="1800" loading="lazy" />
+          <img src="assets/images/sauce-pull-cheeseburger-stack.jpg" alt="Burger Boyz sauce pull cheeseburger" width="1440" height="1800" loading="lazy" />
+          <img src="assets/images/burger-and-fries-table-spread.jpg" alt="Burger Boyz table spread" width="1440" height="1800" loading="lazy" />
         </div>
       </section>
 
-      <section class="ticker" aria-label="Burger Boyz highlights">
+      <section class="takeaway" aria-labelledby="takeaway-title">
+        <p class="label">TAKE AWAY</p>
+        <h2 id="takeaway-title">QUALITY THAT TRAVELS WITH YOU</h2>
+        <p>
+          From the flat-top to your table, every Burger Boyz order is stacked, wrapped,
+          and sent out ready for the first messy bite.
+        </p>
+        <div class="city-row">
+          <article>
+            <span>CANTONMENTS</span>
+            <img src="assets/images/customer-enjoying-burger.jpg" alt="Customer enjoying Burger Boyz" width="206" height="206" loading="lazy" />
+          </article>
+          <article>
+            <span>EAST LEGON</span>
+            <img src="assets/images/chef-serving-burger-at-night.jpg" alt="Chef serving Burger Boyz at night" width="206" height="206" loading="lazy" />
+          </article>
+          <article>
+            <span>ACCRA</span>
+            <img src="assets/images/mini-burger-on-prep-board.jpg" alt="Mini Burger Boyz burger on prep board" width="1080" height="607" loading="lazy" />
+          </article>
+          <article>
+            <span>LATE NIGHT</span>
+            <img src="assets/images/double-patty-burger-closeup.jpg" alt="Double patty Burger Boyz closeup" width="206" height="206" loading="lazy" />
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <p class="label">FULL MENU</p>
+        <h2 id="menu-title">WHICH BOY ARE YOU?</h2>
+        <div class="menu-grid">
+          <article>
+            <span>Beef Burger</span>
+            <h3>Sweet Boy</h3>
+            <p>Grass-fed beef, lettuce, cheese, caramelized onion, egg, ketchup, Boysauce.</p>
+            <strong>GHC 80 / 90</strong>
+          </article>
+          <article>
+            <span>Beef Burger</span>
+            <h3>Play Boy</h3>
+            <p>Grass-fed beef, onion, lettuce, cheese, chili, egg, ketchup, Boysauce.</p>
+            <strong>GHC 75 / 85</strong>
+          </article>
+          <article>
+            <span>Chicken Burger</span>
+            <h3>Fresh Boy</h3>
+            <p>Spicy chicken breast, onion, lettuce, coleslaw, egg, ketchup, Boysauce.</p>
+            <strong>GHC 80</strong>
+          </article>
+          <article>
+            <span>Philly Steak</span>
+            <h3>Wahala Boy</h3>
+            <p>Thinly shaved steak, sauteed sweet onion, cheese, egg, spicy mayo, Boy Sauce.</p>
+            <strong>GHC 110</strong>
+          </article>
+          <article>
+            <span>Loaded Fries</span>
+            <h3>Bad Boy</h3>
+            <p>Spicy fries, chopped crispy chicken, egg, ketchup, Boysauce.</p>
+            <strong>GHC 115</strong>
+          </article>
+          <article>
+            <span>Loaded Fries</span>
+            <h3>Cheezy Bad Boy</h3>
+            <p>Spicy fries, chopped crispy chicken, cheese, egg, ketchup, Boysauce.</p>
+            <strong>GHC 130</strong>
+          </article>
+        </div>
+        <div class="menu-poster">
+          <img src="assets/images/burger-boyz-main-menu-board.jpg" alt="Burger Boyz full main menu board" width="1440" height="810" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="feel" aria-labelledby="feel-title">
         <div>
-          <span>Sweet Boy</span>
-          <span>Play Boy</span>
-          <span>Fresh Boy</span>
-          <span>Wahala Boy</span>
-          <span>Bad Boy Loaded Fries</span>
-          <span>Boy Sauce</span>
-          <span aria-hidden="true">Sweet Boy</span>
-          <span aria-hidden="true">Play Boy</span>
-          <span aria-hidden="true">Fresh Boy</span>
-          <span aria-hidden="true">Wahala Boy</span>
-          <span aria-hidden="true">Bad Boy Loaded Fries</span>
-          <span aria-hidden="true">Boy Sauce</span>
-        </div>
-      </section>
-
-      <section class="intro-band" aria-label="Burger Boyz food promise">
-        <div class="intro-grid">
-          <article class="stat reveal">
-            <strong>2</strong>
-            <span>Accra order lines</span>
-          </article>
-          <article class="stat reveal">
-            <strong>GHC 75+</strong>
-            <span>Signature burgers</span>
-          </article>
-          <article class="stat reveal">
-            <strong>6am</strong>
-            <span>Weekend late-night close</span>
-          </article>
-          <article class="stat reveal">
-            <strong>100%</strong>
-            <span>Boyz-level sauce energy</span>
-          </article>
-        </div>
-      </section>
-
-      <section class="section menu-section" id="menu" aria-labelledby="menu-title">
-        <div class="section-kicker reveal">Real menu</div>
-        <div class="section-heading">
-          <h2 id="menu-title" class="reveal">The Boyz Lineup</h2>
-          <p class="reveal">
-            Built from the latest menu board: beef burgers, chicken, philly steak, loaded fries,
-            sides, extras, and drinks with Ghana cedi pricing.
-          </p>
-        </div>
-
-        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
-          <button class="menu-tab is-active" type="button" role="tab" aria-selected="true" data-menu-filter="all">
-            All
-          </button>
-          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-menu-filter="burgers">
-            Burgers
-          </button>
-          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-menu-filter="loaded">
-            Loaded
-          </button>
-          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-menu-filter="extras">
-            Extras
-          </button>
-        </div>
-
-        <div class="menu-grid" data-menu-grid>
-          <article class="menu-item reveal" data-category="burgers">
-            <img
-              src="assets/images/classic-boyz-burger-on-board.jpg"
-              alt="Classic Burger Boyz beef burger on a wooden board"
-              width="1440"
-              height="1800"
-              loading="lazy"
-            />
-            <div>
-              <p class="menu-category">Beef Burger</p>
-              <h3>Sweet Boy</h3>
-              <p>Butter toasted buns, grass-fed beef patty, lettuce, cheese, caramelized onion, egg, ketchup, Boysauce.</p>
-              <dl>
-                <div><dt>Single</dt><dd>GHC 80</dd></div>
-                <div><dt>Double</dt><dd>GHC 90</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item reveal" data-category="burgers">
-            <img
-              src="assets/images/loaded-burger-handheld-closeup.jpg"
-              alt="Loaded handheld Burger Boyz Play Boy burger closeup"
-              width="1440"
-              height="1800"
-              loading="lazy"
-            />
-            <div>
-              <p class="menu-category">Beef Burger</p>
-              <h3>Play Boy</h3>
-              <p>Butter toasted buns, grass-fed beef patty, onion, lettuce, cheese, chili, egg, ketchup, Boysauce.</p>
-              <dl>
-                <div><dt>Single</dt><dd>GHC 75</dd></div>
-                <div><dt>Double</dt><dd>GHC 85</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item reveal" data-category="burgers">
-            <img
-              src="assets/images/big-boy-tower-burger.jpg"
-              alt="Tall Burger Boyz Big Boy tower burger"
-              width="1080"
-              height="1080"
-              loading="lazy"
-            />
-            <div>
-              <p class="menu-category">Chicken Burger</p>
-              <h3>Fresh Boy</h3>
-              <p>Butter toasted buns, spicy chicken breast, onion, lettuce, coleslaw, egg, ketchup, Boysauce.</p>
-              <dl>
-                <div><dt>Single</dt><dd>GHC 80</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item reveal" data-category="burgers">
-            <img
-              src="assets/images/sauce-pull-cheeseburger-stack.jpg"
-              alt="Burger Boyz cheeseburger stack with sauce pull"
-              width="1440"
-              height="1800"
-              loading="lazy"
-            />
-            <div>
-              <p class="menu-category">Philly Steak</p>
-              <h3>Wahala Boy</h3>
-              <p>Butter toasted 9 inch buns, thinly shaved steak, sauteed sweet onion, cheese, egg, spicy mayo, Boy Sauce.</p>
-              <dl>
-                <div><dt>Price</dt><dd>GHC 110</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item reveal" data-category="loaded">
-            <img
-              src="assets/images/burger-and-fries-table-spread.jpg"
-              alt="Burger Boyz burgers and fries table spread"
-              width="1440"
-              height="1800"
-              loading="lazy"
-            />
-            <div>
-              <p class="menu-category">Loaded Fries</p>
-              <h3>Bad Boy</h3>
-              <p>Spicy fries, chopped crispy chicken, egg, ketchup, and Boysauce.</p>
-              <dl>
-                <div><dt>Price</dt><dd>GHC 115</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item reveal" data-category="loaded">
-            <img
-              src="assets/images/burger-fries-and-drinks-combo.jpg"
-              alt="Burger Boyz combo with burgers, fries, and drinks"
-              width="1440"
-              height="1307"
-              loading="lazy"
-            />
-            <div>
-              <p class="menu-category">Loaded Fries</p>
-              <h3>Cheezy Bad Boy</h3>
-              <p>Spicy fries, chopped crispy chicken, cheese, egg, ketchup, and Boysauce.</p>
-              <dl>
-                <div><dt>Price</dt><dd>GHC 130</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item compact reveal" data-category="extras">
-            <div>
-              <p class="menu-category">Sides</p>
-              <h3>Fries</h3>
-              <dl>
-                <div><dt>Regular Fries</dt><dd>GHC 35</dd></div>
-                <div><dt>Spicy Fries</dt><dd>GHC 35</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item compact reveal" data-category="extras">
-            <div>
-              <p class="menu-category">Extras</p>
-              <h3>Make It Yours</h3>
-              <dl>
-                <div><dt>Beef Patty</dt><dd>GHC 15</dd></div>
-                <div><dt>Spicy Chicken</dt><dd>GHC 20</dd></div>
-                <div><dt>Egg</dt><dd>GHC 10</dd></div>
-                <div><dt>Cheese</dt><dd>GHC 10</dd></div>
-                <div><dt>Caramelized Onion</dt><dd>GHC 10</dd></div>
-                <div><dt>Spicy Mayo</dt><dd>GHC 5</dd></div>
-                <div><dt>Boy Sauce</dt><dd>GHC 5</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="menu-item compact reveal" data-category="extras">
-            <div>
-              <p class="menu-category">Drinks</p>
-              <h3>Cold Things</h3>
-              <dl>
-                <div><dt>Soft Drinks</dt><dd>GHC 10</dd></div>
-                <div><dt>Water</dt><dd>GHC 10</dd></div>
-                <div><dt>Fresh Juice</dt><dd>GHC 35</dd></div>
-                <div><dt>Ice Tea</dt><dd>GHC 35</dd></div>
-              </dl>
-            </div>
-          </article>
-        </div>
-
-        <div class="menu-board reveal">
-          <img
-            src="assets/images/burger-boyz-main-menu-board.jpg"
-            alt="Burger Boyz main menu board with burgers, loaded fries, sides, extras, and drinks"
-            width="1440"
-            height="810"
-            loading="lazy"
-          />
-        </div>
-      </section>
-
-      <section class="signature" id="signature" aria-labelledby="signature-title">
-        <div class="signature-copy reveal">
-          <p class="section-kicker">Signature stack</p>
-          <h2 id="signature-title">Sauce, crunch, heat, repeat.</h2>
+          <p class="label">FEEL IT</p>
+          <h2 id="feel-title">FEEL THE CHANGE</h2>
           <p>
-            The Burger Boyz house style is unapologetic: butter toasted buns, egg, cheese,
-            caramelized onions, crispy chicken, spicy fries, and the glossy Boy Sauce finish.
+            Sauce-pulled, cheese-melted, fries-loaded and made for the kind of craving
+            that does not wait politely.
           </p>
-          <a class="button button-dark" href="https://www.instagram.com/burgerboyzgh/" target="_blank" rel="noopener">
-            Order on Instagram
-          </a>
+          <a class="order-button" href="https://www.instagram.com/burgerboyzgh/" target="_blank" rel="noopener">ORDER NOW</a>
         </div>
-        <div class="signature-grid">
-          <figure class="signature-photo tall reveal">
-            <img
-              src="assets/images/crispy-breakfast-burger-on-board.jpg"
-              alt="Crispy breakfast-style Burger Boyz burger on a board"
-              width="1440"
-              height="1800"
-              loading="lazy"
-            />
-            <figcaption>Breakfast crunch</figcaption>
-          </figure>
-          <figure class="signature-photo reveal">
-            <img
-              src="assets/images/burger-assembly-on-griddle.jpg"
-              alt="Burger Boyz burger assembly on the griddle"
-              width="1440"
-              height="1800"
-              loading="lazy"
-            />
-            <figcaption>Built hot</figcaption>
-          </figure>
-          <figure class="signature-photo reveal">
-            <img
-              src="assets/images/burger-prep-line-with-boysauce.jpg"
-              alt="Burger Boyz prep line with buns and sauce"
-              width="1440"
-              height="1080"
-              loading="lazy"
-            />
-            <figcaption>Sauced heavy</figcaption>
-          </figure>
-        </div>
+        <img src="assets/images/sauce-pull-cheeseburger-stack.jpg" alt="Burger Boyz cheeseburger stack with sauce pull" width="1440" height="1800" loading="lazy" />
       </section>
 
-      <section class="section story-section" aria-labelledby="story-title">
-        <div class="story-media reveal">
-          <img
-            src="assets/images/friends-sharing-burger-boyz.jpg"
-            alt="Friends sharing Burger Boyz at a booth"
-            width="1440"
-            height="957"
-            loading="lazy"
-          />
-        </div>
-        <div class="story-copy reveal">
-          <p class="section-kicker">For the table</p>
-          <h2 id="story-title">The kind of burger run that becomes the plan.</h2>
-          <p>
-            Pull up for the stack, stay for the table spread, then come back for the late-night
-            fries. Burger Boyz is built for hungry friends, quick calls, weekend runs, and sauce
-            stories worth repeating.
-          </p>
-          <div class="contact-strip" aria-label="Order contacts">
-            <a href="tel:+233555800803">055 580 0803</a>
-            <a href="tel:+233256382946">025 638 2946</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="section-kicker reveal">Photo proof</p>
-          <h2 id="gallery-title" class="reveal">Every angle says hungry.</h2>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item wide reveal">
-            <img src="assets/images/burger-boyz-chef-at-stall.jpg" alt="Burger Boyz chef working at a stall" width="1440" height="957" loading="lazy" />
-            <figcaption>Night kitchen</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/images/customer-enjoying-burger.jpg" alt="Customer enjoying a Burger Boyz burger" width="206" height="206" loading="lazy" />
-            <figcaption>First bite</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/images/chef-serving-burger-at-night.jpg" alt="Chef serving a Burger Boyz burger at night" width="206" height="206" loading="lazy" />
-            <figcaption>Served hot</figcaption>
-          </figure>
-          <figure class="gallery-item tall reveal">
-            <img src="assets/images/double-patty-burger-closeup.jpg" alt="Burger Boyz double patty burger closeup" width="206" height="206" loading="lazy" />
-            <figcaption>Double bite</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/images/melted-cheese-beef-burger-closeup.jpg" alt="Melted cheese beef burger closeup from Burger Boyz" width="206" height="206" loading="lazy" />
-            <figcaption>Melted cheese</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/images/classic-cheeseburger-closeup.jpg" alt="Classic Burger Boyz cheeseburger closeup" width="206" height="206" loading="lazy" />
-            <figcaption>Classic closeup</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/images/handheld-mini-cheeseburger.jpg" alt="Handheld mini Burger Boyz cheeseburger" width="206" height="206" loading="lazy" />
-            <figcaption>Mini heat</figcaption>
-          </figure>
-          <figure class="gallery-item wide reveal">
-            <img src="assets/images/mini-burger-on-prep-board.jpg" alt="Mini Burger Boyz burger on a prep board" width="1080" height="607" loading="lazy" />
-            <figcaption>Prep board</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/images/burger-boyz-bun-b-logo.jpg" alt="Burger Boyz letter B sauce detail on a bun" width="206" height="206" loading="lazy" />
-            <figcaption>Marked B</figcaption>
-          </figure>
-          <figure class="gallery-item wide reveal">
-            <img src="assets/images/burger-boyz-red-cream-menu-board.jpg" alt="Burger Boyz red and cream menu board" width="1440" height="810" loading="lazy" />
-            <figcaption>Red cream board</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/images/loaded-fries-menu-detail.jpg" alt="Burger Boyz loaded fries menu detail" width="206" height="206" loading="lazy" />
-            <figcaption>Loaded detail</figcaption>
-          </figure>
-          <figure class="gallery-item wide reveal">
-            <img src="assets/images/burger-boyz-legacy-menu-board.jpg" alt="Burger Boyz legacy menu board with burgers and sides" width="1440" height="808" loading="lazy" />
-            <figcaption>Legacy board</figcaption>
-          </figure>
-          <figure class="gallery-item tall reveal">
-            <img src="assets/images/burger-boyz-black-menu-poster.jpg" alt="Burger Boyz black menu poster with breakfast burgers and beef burgers" width="1440" height="1800" loading="lazy" />
-            <figcaption>Menu poster</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="visit-section" id="visit" aria-labelledby="visit-title">
-        <div class="visit-copy reveal">
-          <p class="section-kicker">Pull up</p>
-          <h2 id="visit-title">Cantonments by day. East Legon on weekends.</h2>
-          <p>
-            EY Building, Cantonments. East Legon Garage on weekends. Open Monday to Thursday
-            9am to 11pm, Friday to Sunday 9am to 6am.
-          </p>
-        </div>
-        <div class="visit-actions reveal">
-          <a class="button button-primary" href="tel:+233555800803">Call 055 580 0803</a>
-          <a class="button button-dark" href="tel:+233256382946">Call 025 638 2946</a>
-          <a class="button button-ghost" href="https://www.instagram.com/burgerboyzgh/" target="_blank" rel="noopener">
-            @burgerboyzgh
-          </a>
+      <section class="visit" id="visit" aria-labelledby="visit-title">
+        <h2 id="visit-title">BURGER BOYZ</h2>
+        <p>EY Building, Cantonments · East Legon Garage on weekends</p>
+        <div>
+          <a href="tel:+233555800803">055 580 0803</a>
+          <a href="tel:+233256382946">025 638 2946</a>
+          <a href="https://www.instagram.com/burgerboyzgh/" target="_blank" rel="noopener">@burgerboyzgh</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div>
-        <img src="assets/images/burger-boyz-logo-mark.jpg" alt="Burger Boyz logo mark" width="70" height="70" />
-        <p>Burger Boyz</p>
-      </div>
-      <nav aria-label="Footer navigation">
-        <a href="#menu">Menu</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#visit">Visit</a>
-      </nav>
-      <p>Sweet Boy. Play Boy. Fresh Boy. Wahala Boy.</p>
+      <a href="#top">Home Home</a>
+      <a href="#burgers">Burgers Burgers</a>
+      <a href="#menu">Menu Menu</a>
+      <a href="#visit">Contact Contact</a>
+      <p>Smashed patties · toasted buns · Boy Sauce</p>
     </footer>
 
     <script src="assets/vendor/gsap.min.js" defer></script>
     <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
-    <script src="scripts.js" defer></script>
+    <script src="scripts.js?v=crav-rebuild-1" defer></script>
   </body>
 </html>
