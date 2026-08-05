@@ -82,7 +82,8 @@ const initMotion = () => {
     .from(".hero-burger", { scale: 0.82, y: 80, rotate: -5, autoAlpha: 0, duration: 1.08, ease: "elastic.out(1, 0.7)" }, "-=0.42")
     .from(".brand-word", { scale: 0.86, y: 45, autoAlpha: 0, duration: 0.72, ease: "back.out(1.7)" }, "-=0.52")
     .from(".sticker, .hero-bites span", { scale: 0, rotate: 18, autoAlpha: 0, duration: 0.48, stagger: 0.08, ease: "back.out(2)" }, "-=0.36")
-    .from(".hero-copy, .hero-meta", { y: 18, autoAlpha: 0, duration: 0.46, stagger: 0.06, ease: "power2.out" }, "-=0.2");
+    .from(".hero-copy, .hero-meta", { y: 18, autoAlpha: 0, duration: 0.46, stagger: 0.06, ease: "power2.out" }, "-=0.2")
+    .from(".hero-cta", { y: 18, scale: 0.92, autoAlpha: 0, duration: 0.5, ease: "back.out(1.7)" }, "-=0.3");
 
   gsap.to(".hero-burger", {
     y: -12,
@@ -146,8 +147,15 @@ const initMotion = () => {
   }
 
   window.setTimeout(() => {
-    gsap.set(".site-header, .poster-title span, .hero-burger, .brand-word, .sticker, .hero-bites span, .hero-copy, .hero-meta", {
+    if (loader) {
+      loader.style.display = "none";
+    }
+
+    gsap.set(".site-header, .poster-title span, .hero-burger, .brand-word, .sticker, .hero-bites span, .hero-copy, .hero-meta, .hero-cta", {
       clearProps: "opacity,visibility"
+    });
+    gsap.set(".site-header, .poster-title span, .hero-burger, .brand-word, .sticker, .hero-bites span, .hero-copy, .hero-meta, .hero-cta", {
+      clearProps: "transform"
     });
   }, 2600);
 };

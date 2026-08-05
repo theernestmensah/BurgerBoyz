@@ -252,7 +252,7 @@ button {
   transform: translateX(-50%);
   color: var(--red);
   font-family: var(--poster);
-  font-size: clamp(5.2rem, 15.8vw, 15rem);
+  font-size: clamp(4.6rem, 13.6vw, 13rem);
   line-height: 0.72;
   text-align: center;
   text-transform: uppercase;
@@ -361,6 +361,36 @@ button {
 .hero-copy-right {
   right: 32px;
   text-align: right;
+}
+
+.hero-cta {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  bottom: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transform: translateX(-50%);
+  padding: 15px 30px;
+  border: 3px solid var(--red-dark);
+  border-radius: var(--radius);
+  background: var(--red);
+  color: var(--paper);
+  font-family: var(--poster);
+  font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+  text-transform: uppercase;
+  box-shadow: 0 8px 0 var(--red-dark);
+  transition: transform 0.2s ease;
+}
+
+.hero-cta span {
+  font-family: var(--body);
+  font-size: 1.1em;
+}
+
+.hero-cta:hover {
+  transform: translateX(-50%) translateY(-2px);
 }
 
 .classic {
@@ -783,6 +813,11 @@ button {
     font-size: 1rem;
   }
 
+  .hero-cta {
+    padding: 12px 22px;
+    font-size: clamp(0.85rem, 1.6vw, 1rem);
+  }
+
   .experience,
   .feel {
     grid-template-columns: 1fr;
@@ -831,7 +866,7 @@ button {
 
   .poster-title {
     top: 17vh;
-    font-size: clamp(3.1rem, 14.8vw, 5.2rem);
+    font-size: clamp(2.6rem, 12.6vw, 4.6rem);
     text-shadow:
       4px 0 var(--white),
       -4px 0 var(--white),
@@ -860,12 +895,28 @@ button {
   }
 
   .brand-word {
-    bottom: 17vh;
-    font-size: clamp(4rem, 22vw, 7rem);
+    position: static;
+    left: auto;
+    transform: none;
+    margin: 4px 0 0;
+    text-align: center;
+    font-size: clamp(3.4rem, 19vw, 6rem);
   }
 
-  .hero-copy {
+  .hero-copy-right {
     display: none;
+  }
+
+  .hero-copy-left {
+    position: static;
+    max-width: 320px;
+    margin: 10px auto 0;
+    text-align: center;
+  }
+
+  .hero-cta {
+    position: static;
+    margin: 18px auto 0;
   }
 
   .classic {
@@ -920,20 +971,14 @@ button {
     display: none;
   }
 
-  .hero-copy {
-    position: static;
+  .hero-copy-left {
     max-width: 100%;
     margin-top: 4px;
-    text-align: center;
   }
 
   .hero {
     align-content: center;
     gap: 6px;
     padding-bottom: 18px;
-  }
-
-  .brand-word {
-    bottom: 15vh;
   }
 }
