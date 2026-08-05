@@ -68,6 +68,10 @@ const initMotion = () => {
     gsap.registerPlugin(ScrollTrigger);
   }
 
+  if (menuDrawer) {
+    gsap.set(menuDrawer, { yPercent: -100 });
+  }
+
   gsap.set(loader, { display: "grid" });
   gsap.timeline()
     .fromTo("[data-loader] span", { y: 28, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.42, ease: "power3.out" })

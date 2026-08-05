@@ -183,7 +183,6 @@ button {
   padding: 38px;
   background: var(--red);
   color: var(--paper);
-  transform: translateY(-100%);
   visibility: hidden;
 }
 
